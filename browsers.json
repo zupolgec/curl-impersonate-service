@@ -476,6 +476,16 @@
             },
             "binary": "curl-impersonate",
             "wrapper_script": "curl_safari270_ios"
+        },
+        {
+            "name": "chrome154",
+            "browser": {
+                "name": "chrome",
+                "version": "154",
+                "os": "macos"
+            },
+            "binary": "curl-impersonate",
+            "wrapper_script": "curl_chrome154"
         }
     ]
 }

@@ -7,6 +7,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+- curl-impersonate updated from v2.3.3 to v2.4.1. New browser profiles: chrome154.
+
 ## [1.7.3] - 2026-11-30
 
 ### Changed
