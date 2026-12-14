@@ -486,6 +486,16 @@
             },
             "binary": "curl-impersonate",
             "wrapper_script": "curl_chrome154"
+        },
+        {
+            "name": "firefox160",
+            "browser": {
+                "name": "firefox",
+                "version": "160",
+                "os": "win10"
+            },
+            "binary": "curl-impersonate",
+            "wrapper_script": "curl_firefox160"
         }
     ]
 }

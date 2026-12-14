@@ -7,6 +7,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+- curl-impersonate updated from v2.4.1 to v2.4.2. New browser profiles: firefox160.
+
 ## [1.7.4] - 2026-12-07
 
 ### Changed
