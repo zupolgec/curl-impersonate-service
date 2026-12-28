@@ -7,6 +7,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+- curl-impersonate updated from v2.4.2 to v2.5.0.
+
 ## [1.7.5] - 2026-12-14
 
 ### Changed
